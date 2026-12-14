@@ -4,4 +4,4 @@
 
 ##1. Workflow 
 
-To create GitHub Actions, you need folder called `/github/workflows`
+To create GitHub Actions, you need folder called `.github/workflows`
